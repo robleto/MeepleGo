@@ -27,6 +27,9 @@ updates:
       - dependency-name: "*"
         update-types:
           - "version-update:semver-major"
+      # Newer supabase-js needs Node 22 and failed the Netlify build, so the
+      # Supabase packages get a hand upgrade in their own PR.
+      - dependency-name: "@supabase/*"
     labels:
       - "dependencies"
     commit-message:
